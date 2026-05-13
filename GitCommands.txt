@@ -1,0 +1,16 @@
+rm index.js
+git status
+git add checking_log_time.sh index.html
+git status
+git status
+git add index.js
+git status
+git commit -m "For DevOps Practice"
+git status
+rm index.js
+restore index.js
+ls
+git status
+git restore index.js
+ls
+node index.js
